@@ -49,7 +49,7 @@ const categories: CertCategory[] = [
         link: "https://www.credly.com/badges/aa188b95-4c78-4612-a6e0-7f4c437d3dda/public_url"
       },
       { 
-        title: "PhilNITS Information Technology Passport (IP)\n [In-progress]", //aws
+        title: "PhilNITS Information Technology Passport (IP)\n", //aws
         issuer: "PhilNITS", 
         logo: "/logos/philnits-logo.png",
         iconBg: "bg-slate-50",
